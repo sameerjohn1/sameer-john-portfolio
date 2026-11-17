@@ -83,9 +83,9 @@ export const HeroSection = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            Full Stack Developer (2+ years) building fast, scalable web apps
-            with React, Next.js, Node.js and MongoDB. Cut production re-renders
-            by ~40%.
+            Frontend Developer (React.js, Next.js) and MERN Stack Developer with
+            2+ years of experience building fast, scalable web apps for SaaS and
+            e-commerce. Cut unnecessary re-renders by ~40% in production.
           </motion.p>
 
           <motion.div
@@ -106,8 +106,8 @@ export const HeroSection = () => {
               View Work <ArrowRight className="w-4 h-4" />
             </Button>
             <a
-              href="/assets/Sameer_John_Full_Stack_Developer_Resume.pdf"
-              download="Sameer_John_Full_Stack_Developer_Resume.pdf"
+              href="/assets/Sameer_John_Resume_Updated.pdf"
+              download="Sameer_John_Resume"
               className={buttonVariants({
                 variant: "outline",
                 size: "lg",
@@ -201,7 +201,7 @@ export const HeroSection = () => {
                   </h3>
 
                   <div className="inline-flex items-center gap-1.5 mt-1 px-3 py-0.5 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs font-semibold">
-                    <span>Full Stack Developer</span>
+                    <span>FRONTEND & MERN DEV</span>
                   </div>
                 </div>
 

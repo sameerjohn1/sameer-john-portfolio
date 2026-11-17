@@ -55,7 +55,8 @@ export const Footer = () => {
                 Sameer John
               </span>
               <span className="text-[10px] font-bold text-muted-foreground tracking-widest uppercase mt-0.5">
-                Full Stack Developer | React.js & Next.js | MERN Stack{" "}
+                Frontend Developer (React.js, Next.js) | MERN Stack
+                Developer{" "}
               </span>
             </div>
           </div>

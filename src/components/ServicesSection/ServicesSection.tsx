@@ -6,25 +6,25 @@ const services = [
     icon: Code2,
     title: "Full-Stack Development",
     description:
-      "Building scalable web applications with React, Next.js, Node.js, Express, and MongoDB.",
+      "Building scalable SaaS and e-commerce applications with React.js, Next.js, Node.js, Express.js, and MongoDB.",
   },
   {
     icon: Palette,
-    title: "Modern UI Development",
+    title: "MVP & Full-Stack Builds",
     description:
-      "Creating responsive, accessible interfaces with clean design systems and intuitive user experiences.",
+      "End-to-end SaaS and e-commerce products with Node.js, Express and MongoDB, including JWT authentication and role-based access.",
   },
   {
     icon: Cpu,
     title: "Performance Optimization",
     description:
-      "Improving application speed, rendering performance, and overall user experience through optimized code.",
+      "I profile first, then fix unnecessary re-renders and slow pages with memoization, code splitting, lazy loading and virtualization.",
   },
   {
     icon: Layers,
-    title: "API & Backend Integration",
+    title: "APIs, Payments & Dashboards",
     description:
-      "Developing reliable APIs and integrating databases, authentication, third-party services, and modern web tools.",
+      "REST API integration with RTK Query or TanStack Query, Stripe Checkout payments, and admin dashboards with search, filters and order management.",
   },
 ];
 

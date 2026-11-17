@@ -3,7 +3,7 @@ export const projects = [
     id: 1,
     title: "GreenCart: Grocery Delivery Platform (MERN)",
     subtitle:
-      "A grocery delivery platform built solo and deployed as three separate Vercel apps: a customer storefront, an admin dashboard and a REST API. Customers get JWT auth with email OTP (Brevo), debounced search, a persistent cart, address management, order tracking, and cash on delivery or Stripe Checkout with idempotent payment verification. The admin dashboard has revenue and order stats, order filters with controlled status transitions, and product management with Cloudinary uploads. TanStack Query caching makes revisited pages load instantly. Built with React 19, Vite, Tailwind CSS v4, Node.js, Express 5 and MongoDB.",
+      "A grocery delivery platform built solo and deployed as three separate Vercel apps: a customer storefront, an admin dashboard and a REST API. Customers get JWT auth with email OTP (Brevo), debounced search, a persistent cart, address management, order tracking, and cash on delivery or Stripe Checkout (test mode) with idempotent payment verification. The admin dashboard has revenue and order stats, order filters with controlled status transitions, and product management with Cloudinary uploads. TanStack Query caching makes revisited pages load instantly. Built with React 19, Vite, Tailwind CSS v4, Node.js, Express 5 and MongoDB.",
     image: "/assets/images/greencart.png",
     link: "https://mern-grocery-delivery-platform-ooo5.vercel.app/",
     gridClass: "md:col-span-7 h-[420px]",

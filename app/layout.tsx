@@ -6,9 +6,16 @@ import { AppThemeProvider } from "@/components/AppThemeProvider";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Sameer John — Portfolio",
+  title: "Sameer John | Frontend & MERN Developer (React.js, Next.js)",
   description:
-    "A premium portfolio for Sameer John, Director of Product Engineering.",
+    "Frontend & MERN Developer (2+ years) building fast, scalable web apps with React, Next.js, Node.js and MongoDB. Cut unnecessary re-renders by ~40% in production.",
+  openGraph: {
+    title: "Sameer John | Frontend & MERN Developer",
+    description:
+      "Fast, scalable web apps for SaaS and e-commerce with React.js, Next.js, Node.js and MongoDB.",
+    url: "https://sameer-john-portfolio.vercel.app/",
+    type: "website",
+  },
   icons: {
     icon: "/logo.svg",
   },
