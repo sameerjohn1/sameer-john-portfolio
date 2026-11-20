@@ -83,9 +83,10 @@ export const HeroSection = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            Frontend Developer (React.js, Next.js) and MERN Stack Developer with
-            2+ years of experience building fast, scalable web apps for SaaS and
-            e-commerce. Cut unnecessary re-renders by ~40% in production.
+            Frontend-focused Full Stack Developer with 2+ years of experience
+            building SaaS and e-commerce apps with React.js, Next.js, TypeScript
+            and Node.js. I cut unnecessary re-renders by ~40% in production and
+            have shipped four full-stack products end to end.
           </motion.p>
 
           <motion.div
@@ -106,7 +107,7 @@ export const HeroSection = () => {
               View Work <ArrowRight className="w-4 h-4" />
             </Button>
             <a
-              href="/assets/Sameer_John_Resume_Updated.pdf"
+              href="/assets/Sameer_John_Updated_Resume.pdf"
               download="Sameer_John_Resume"
               className={buttonVariants({
                 variant: "outline",

@@ -45,11 +45,13 @@ export const AboutSection = () => {
             </h2>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Frontend Developer specializing in React.js and Next.js, with 2+
-              years of experience on SaaS and e-commerce apps. Cut unnecessary
-              re-renders by about 40% in production. Also build Node.js, Express
-              and MongoDB backends, and use AI tools to ship faster without
-              lowering code quality.
+              Frontend-focused Full Stack Developer with 2+ years of experience
+              building SaaS and e-commerce apps with React.js, Next.js and
+              TypeScript. At Deutics Global, I profiled a production app and cut
+              unnecessary re-renders by about 40%, owned 20+ React components
+              and integrated 15+ REST APIs with RTK Query. I also build Node.js,
+              Express and MongoDB backends, and I use AI tools to move faster
+              while reviewing and testing every line I ship.
             </p>
           </div>
         </div>

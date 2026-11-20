@@ -6,15 +6,27 @@ import { AppThemeProvider } from "@/components/AppThemeProvider";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Sameer John | Frontend & MERN Developer (React.js, Next.js)",
+  metadataBase: new URL("https://sameer-john-portfolio.vercel.app"),
+  title: "Sameer John | Full Stack Developer (React.js, Next.js)",
   description:
-    "Frontend & MERN Developer (2+ years) building fast, scalable web apps with React, Next.js, Node.js and MongoDB. Cut unnecessary re-renders by ~40% in production.",
+    "Frontend-focused Full Stack Developer with 2+ years of experience building SaaS and e-commerce apps with React, Next.js, TypeScript and Node.js. Open to work.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Sameer John | Frontend & MERN Developer",
+    title: "Sameer John | Full Stack Developer (React.js, Next.js)",
     description:
-      "Fast, scalable web apps for SaaS and e-commerce with React.js, Next.js, Node.js and MongoDB.",
-    url: "https://sameer-john-portfolio.vercel.app/",
+      "Fast, scalable SaaS and e-commerce apps with React.js, Next.js, TypeScript, Node.js and MongoDB. Cut unnecessary re-renders by ~40% in production.",
+    url: "/",
+    siteName: "Sameer John Portfolio",
+    locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sameer John | Full Stack Developer (React.js, Next.js)",
+    description:
+      "Frontend-focused Full Stack Developer building SaaS and e-commerce apps with React, Next.js, TypeScript and Node.js.",
   },
   icons: {
     icon: "/logo.svg",
