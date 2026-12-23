@@ -107,7 +107,7 @@ export const HeroSection = () => {
               View Work <ArrowRight className="w-4 h-4" />
             </Button>
             <a
-              href="/assets/Sameer_John_Updated_Resume.pdf"
+              href="/assets/Sameer_John_Resume-updated.pdf"
               download="Sameer_John_Resume"
               className={buttonVariants({
                 variant: "outline",
